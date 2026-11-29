@@ -1,7 +1,7 @@
 {
  "started": "2026-11-25T06:15:40Z",
  "start_bankroll": 150,
- "bankroll": 163.59,
+ "bankroll": 166.17,
  "trades": [
   {
    "id": "KXBTC15M-26NOV250145-45-yes",
@@ -82,6 +82,26 @@
    "settled": "2026-11-29T07:17:18Z",
    "result": "win",
    "pl": 0.76
+  },
+  {
+   "id": "KXBTC15M-26NOV291130-30-yes",
+   "ticker": "KXBTC15M-26NOV291130-30",
+   "series": "KXBTC15M",
+   "side": "yes",
+   "price": 0.967,
+   "contracts": 84,
+   "fee": 0.19,
+   "cost": 81.42,
+   "p": 0.9796,
+   "edge": 0.0103,
+   "safety": 2.05,
+   "strike": 59846.23,
+   "opened": "2026-11-29T16:25:05Z",
+   "close_time": "2026-11-29T16:30:00Z",
+   "mins_left": 4.92,
+   "settled": "2026-11-29T16:30:38Z",
+   "result": "win",
+   "pl": 2.58
   }
  ],
  "decisions": [
@@ -318,6 +338,24 @@
    "reason": "too close to target"
   },
   {
+   "t": "2026-11-29T16:25:05Z",
+   "series": "KXBTC15M",
+   "ticker": "KXBTC15M-26NOV291130-30",
+   "mins_left": 4.92,
+   "yes_ask": 0.967,
+   "no_ask": 0.034,
+   "side": "yes",
+   "ask": 0.967,
+   "p": 0.9796,
+   "edge": 0.0103,
+   "safety": 2.05,
+   "jump": 0.79,
+   "strike": 59846.23,
+   "est": 59970.07,
+   "action": "bet",
+   "reason": "84 contracts, cost $81.42"
+  },
+  {
    "series": "KXGOLD15M",
    "action": "skip",
    "reason": "no open market"
@@ -339,7 +377,8 @@
   "KXBTC15M-26NOV280600-00": "market and model disagree on side",
   "KXBTC15M-26NOV281345-45": "price above limit 99c",
   "KXBTC15M-26NOV281915-15": "bet",
-  "KXBTC15M-26NOV290230-30": "too close to target"
+  "KXBTC15M-26NOV290230-30": "too close to target",
+  "KXBTC15M-26NOV291130-30": "bet"
  },
  "windows_seen": [
   "KXBTC15M-26NOV250130-30",
@@ -372,11 +411,13 @@
   "KXBTC15M-26NOV281345-45",
   "KXBTC15M-26NOV281400-00",
   "KXBTC15M-26NOV281915-15",
-  "KXBTC15M-26NOV290230-30"
+  "KXBTC15M-26NOV290230-30",
+  "KXBTC15M-26NOV291130-30",
+  "KXBTC15M-26NOV291145-45"
  ],
  "pause_until": null,
  "status": "running",
- "last_run": "2026-11-29T07:26:06Z",
+ "last_run": "2026-11-29T16:32:39Z",
  "errors": [],
  "config": {
   "enabled": true,
