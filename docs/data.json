@@ -1,7 +1,7 @@
 {
  "started": "2026-11-25T06:15:40Z",
  "start_bankroll": 150,
- "bankroll": 162.83,
+ "bankroll": 81.59,
  "trades": [
   {
    "id": "KXBTC15M-26NOV250145-45-yes",
@@ -62,6 +62,26 @@
    "settled": "2026-11-28T10:52:28Z",
    "result": "win",
    "pl": 1.29
+  },
+  {
+   "id": "KXBTC15M-26NOV281915-15-no",
+   "ticker": "KXBTC15M-26NOV281915-15",
+   "series": "KXBTC15M",
+   "side": "no",
+   "price": 0.99,
+   "contracts": 82,
+   "fee": 0.06,
+   "cost": 81.24,
+   "p": 0.9864,
+   "edge": -0.0044,
+   "safety": 2.21,
+   "strike": 59320.04,
+   "opened": "2026-11-29T00:13:03Z",
+   "close_time": "2026-11-29T00:15:00Z",
+   "mins_left": 1.95,
+   "settled": null,
+   "result": null,
+   "pl": 0.0
   }
  ],
  "decisions": [
@@ -262,6 +282,24 @@
    "reason": "price above limit 99c"
   },
   {
+   "t": "2026-11-29T00:13:03Z",
+   "series": "KXBTC15M",
+   "ticker": "KXBTC15M-26NOV281915-15",
+   "mins_left": 1.95,
+   "yes_ask": 0.011,
+   "no_ask": 0.99,
+   "side": "no",
+   "ask": 0.99,
+   "p": 0.9864,
+   "edge": -0.0044,
+   "safety": 2.21,
+   "jump": 0.47,
+   "strike": 59320.04,
+   "est": 59267.93,
+   "action": "bet",
+   "reason": "82 contracts, cost $81.24"
+  },
+  {
    "series": "KXGOLD15M",
    "action": "skip",
    "reason": "no open market"
@@ -281,7 +319,8 @@
   "KXBTC15M-26NOV271500-00": "price above limit 99c",
   "KXBTC15M-26NOV272145-45": "bet",
   "KXBTC15M-26NOV280600-00": "market and model disagree on side",
-  "KXBTC15M-26NOV281345-45": "price above limit 99c"
+  "KXBTC15M-26NOV281345-45": "price above limit 99c",
+  "KXBTC15M-26NOV281915-15": "bet"
  },
  "windows_seen": [
   "KXBTC15M-26NOV250130-30",
@@ -312,11 +351,12 @@
   "KXBTC15M-26NOV280600-00",
   "KXBTC15M-26NOV280615-15",
   "KXBTC15M-26NOV281345-45",
-  "KXBTC15M-26NOV281400-00"
+  "KXBTC15M-26NOV281400-00",
+  "KXBTC15M-26NOV281915-15"
  ],
  "pause_until": null,
  "status": "running",
- "last_run": "2026-11-28T18:51:54Z",
+ "last_run": "2026-11-29T00:14:33Z",
  "errors": [],
  "config": {
   "enabled": true,
