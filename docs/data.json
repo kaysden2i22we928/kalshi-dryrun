@@ -1,7 +1,7 @@
 {
  "started": "2026-11-25T06:15:40Z",
  "start_bankroll": 150,
- "bankroll": 91.8,
+ "bankroll": 99.27,
  "trades": [
   {
    "id": "KXBTC15M-26NOV250145-45-yes",
@@ -182,6 +182,26 @@
    "settled": "2026-12-05T18:57:22Z",
    "result": "win",
    "pl": 2.81
+  },
+  {
+   "id": "KXBTC15M-26DEC052000-00-no",
+   "ticker": "KXBTC15M-26DEC052000-00",
+   "series": "KXBTC15M",
+   "side": "no",
+   "price": 0.85,
+   "contracts": 53,
+   "fee": 0.48,
+   "cost": 45.53,
+   "p": 0.9806,
+   "edge": 0.1216,
+   "safety": 2.07,
+   "strike": 43276.62,
+   "opened": "2026-12-06T00:57:06Z",
+   "close_time": "2026-12-06T01:00:00Z",
+   "mins_left": 2.9,
+   "settled": "2026-12-06T01:00:37Z",
+   "result": "win",
+   "pl": 7.47
   }
  ],
  "decisions": [
@@ -731,6 +751,24 @@
    "reason": "price above limit 99c"
   },
   {
+   "t": "2026-12-06T00:57:06Z",
+   "series": "KXBTC15M",
+   "ticker": "KXBTC15M-26DEC052000-00",
+   "mins_left": 2.9,
+   "yes_ask": 0.16,
+   "no_ask": 0.85,
+   "side": "no",
+   "ask": 0.85,
+   "p": 0.9806,
+   "edge": 0.1216,
+   "safety": 2.07,
+   "jump": 0.27,
+   "strike": 43276.62,
+   "est": 43090.11,
+   "action": "bet",
+   "reason": "53 contracts, cost $45.53"
+  },
+  {
    "series": "KXGOLD15M",
    "action": "skip",
    "reason": "no open market"
@@ -773,7 +811,8 @@
   "KXGOLD15M-26DEC041430-30": "bet",
   "KXBTC15M-26DEC042100-00": "price above limit 99c",
   "KXBTC15M-26DEC050545-45": "bet",
-  "KXBTC15M-26DEC051400-00": "price above limit 99c"
+  "KXBTC15M-26DEC051400-00": "price above limit 99c",
+  "KXBTC15M-26DEC052000-00": "bet"
  },
  "windows_seen": [
   "KXBTC15M-26NOV250130-30",
@@ -840,11 +879,13 @@
   "KXBTC15M-26DEC042115-15",
   "KXBTC15M-26DEC050545-45",
   "KXBTC15M-26DEC051400-00",
-  "KXBTC15M-26DEC051415-15"
+  "KXBTC15M-26DEC051415-15",
+  "KXBTC15M-26DEC052000-00",
+  "KXBTC15M-26DEC052015-15"
  ],
  "pause_until": null,
  "status": "running",
- "last_run": "2026-12-05T19:06:11Z",
+ "last_run": "2026-12-06T01:01:22Z",
  "errors": [],
  "config": {
   "enabled": true,
