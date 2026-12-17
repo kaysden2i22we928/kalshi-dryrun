@@ -1366,6 +1366,42 @@
    "series": "KXGOLD15M",
    "action": "skip",
    "reason": "no open market"
+  },
+  {
+   "t": "2026-12-17T16:40:06Z",
+   "series": "KXBTC15M",
+   "ticker": "KXBTC15M-26DEC171145-45",
+   "mins_left": 4.89,
+   "yes_ask": 0.83,
+   "no_ask": 0.18,
+   "side": "yes",
+   "ask": 0.83,
+   "p": 0.6345,
+   "edge": -0.2055,
+   "safety": 0.34,
+   "jump": 0.92,
+   "strike": 45552.48,
+   "est": 45583.69,
+   "action": "skip",
+   "reason": "too close to target"
+  },
+  {
+   "t": "2026-12-17T16:40:06Z",
+   "series": "KXGOLD15M",
+   "ticker": "KXGOLD15M-26DEC171145-45",
+   "mins_left": 4.89,
+   "yes_ask": 0.83,
+   "no_ask": 0.18,
+   "side": "yes",
+   "ask": 0.83,
+   "p": 0.6297,
+   "edge": -0.2103,
+   "safety": 0.33,
+   "jump": 0.31,
+   "strike": 3675.77,
+   "est": 3677.05,
+   "action": "skip",
+   "reason": "too close to target"
   }
  ],
  "skips": {
@@ -1442,7 +1478,9 @@
   "KXBTC15M-26DEC162215-15": "price above limit 99c",
   "KXGOLD15M-26DEC162215-15": "price above limit 99c",
   "KXBTC15M-26DEC170515-15": "price above limit 99c",
-  "KXGOLD15M-26DEC170515-15": "price above limit 99c"
+  "KXGOLD15M-26DEC170515-15": "price above limit 99c",
+  "KXBTC15M-26DEC171145-45": "too close to target",
+  "KXGOLD15M-26DEC171145-45": "too close to target"
  },
  "windows_seen": [
   "KXBTC15M-26NOV250130-30",
@@ -1577,11 +1615,13 @@
   "KXBTC15M-26DEC170515-15",
   "KXGOLD15M-26DEC170515-15",
   "KXBTC15M-26DEC170530-30",
-  "KXGOLD15M-26DEC170530-30"
+  "KXGOLD15M-26DEC170530-30",
+  "KXBTC15M-26DEC171145-45",
+  "KXGOLD15M-26DEC171145-45"
  ],
  "pause_until": null,
  "status": "running",
- "last_run": "2026-12-17T10:15:48Z",
+ "last_run": "2026-12-17T16:40:06Z",
  "errors": [],
  "config": {
   "enabled": true,
