@@ -1683,6 +1683,18 @@
    "reason": "62 contracts, cost $60.50"
   },
   {
+   "t": "2026-12-19T22:29:49Z",
+   "series": "KXBTC15M",
+   "ticker": "KXBTC15M-26DEC191730-30",
+   "mins_left": 0.17,
+   "yes_ask": 1.0,
+   "no_ask": 0.001,
+   "side": "yes",
+   "ask": 1.0,
+   "action": "skip",
+   "reason": "price above limit 99c"
+  },
+  {
    "series": "KXGOLD15M",
    "action": "skip",
    "reason": "no open market"
@@ -1779,7 +1791,8 @@
   "KXBTC15M-26DEC190030-30": "price above limit 99c",
   "KXBTC15M-26DEC190600-00": "price above limit 99c",
   "KXBTC15M-26DEC191100-00": "too close to target",
-  "KXBTC15M-26DEC191430-30": "bet"
+  "KXBTC15M-26DEC191430-30": "bet",
+  "KXBTC15M-26DEC191730-30": "price above limit 99c"
  },
  "windows_seen": [
   "KXBTC15M-26NOV250130-30",
@@ -1944,11 +1957,13 @@
   "KXBTC15M-26DEC190615-15",
   "KXBTC15M-26DEC191100-00",
   "KXBTC15M-26DEC191430-30",
-  "KXBTC15M-26DEC191445-45"
+  "KXBTC15M-26DEC191445-45",
+  "KXBTC15M-26DEC191730-30",
+  "KXBTC15M-26DEC191745-45"
  ],
  "pause_until": null,
  "status": "running",
- "last_run": "2026-12-19T19:31:15Z",
+ "last_run": "2026-12-19T22:36:36Z",
  "errors": [],
  "config": {
   "enabled": true,
