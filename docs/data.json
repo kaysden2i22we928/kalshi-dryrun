@@ -1,7 +1,7 @@
 {
  "started": "2026-11-25T06:15:40Z",
  "start_bankroll": 150,
- "bankroll": 121.34,
+ "bankroll": 122.84,
  "trades": [
   {
    "id": "KXBTC15M-26NOV250145-45-yes",
@@ -322,6 +322,26 @@
    "settled": "2026-12-18T21:00:42Z",
    "result": "win",
    "pl": 0.91
+  },
+  {
+   "id": "KXBTC15M-26DEC191430-30-yes",
+   "ticker": "KXBTC15M-26DEC191430-30",
+   "series": "KXBTC15M",
+   "side": "yes",
+   "price": 0.974,
+   "contracts": 62,
+   "fee": 0.11,
+   "cost": 60.5,
+   "p": 0.9792,
+   "edge": 0.0035,
+   "safety": 2.04,
+   "strike": 46888.19,
+   "opened": "2026-12-19T19:25:42Z",
+   "close_time": "2026-12-19T19:30:00Z",
+   "mins_left": 4.29,
+   "settled": "2026-12-19T19:30:44Z",
+   "result": "win",
+   "pl": 1.5
   }
  ],
  "decisions": [
@@ -1645,6 +1665,24 @@
    "reason": "too close to target"
   },
   {
+   "t": "2026-12-19T19:25:42Z",
+   "series": "KXBTC15M",
+   "ticker": "KXBTC15M-26DEC191430-30",
+   "mins_left": 4.29,
+   "yes_ask": 0.974,
+   "no_ask": 0.027,
+   "side": "yes",
+   "ask": 0.974,
+   "p": 0.9792,
+   "edge": 0.0035,
+   "safety": 2.04,
+   "jump": 0.92,
+   "strike": 46888.19,
+   "est": 47012.21,
+   "action": "bet",
+   "reason": "62 contracts, cost $60.50"
+  },
+  {
    "series": "KXGOLD15M",
    "action": "skip",
    "reason": "no open market"
@@ -1740,7 +1778,8 @@
   "KXBTC15M-26DEC181930-30": "too close to target",
   "KXBTC15M-26DEC190030-30": "price above limit 99c",
   "KXBTC15M-26DEC190600-00": "price above limit 99c",
-  "KXBTC15M-26DEC191100-00": "too close to target"
+  "KXBTC15M-26DEC191100-00": "too close to target",
+  "KXBTC15M-26DEC191430-30": "bet"
  },
  "windows_seen": [
   "KXBTC15M-26NOV250130-30",
@@ -1903,11 +1942,13 @@
   "KXBTC15M-26DEC190045-45",
   "KXBTC15M-26DEC190600-00",
   "KXBTC15M-26DEC190615-15",
-  "KXBTC15M-26DEC191100-00"
+  "KXBTC15M-26DEC191100-00",
+  "KXBTC15M-26DEC191430-30",
+  "KXBTC15M-26DEC191445-45"
  ],
  "pause_until": null,
  "status": "running",
- "last_run": "2026-12-19T15:56:49Z",
+ "last_run": "2026-12-19T19:31:15Z",
  "errors": [],
  "config": {
   "enabled": true,
