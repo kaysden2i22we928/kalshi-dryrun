@@ -2030,11 +2030,12 @@
   "KXBTC15M-26DEC200200-00",
   "KXBTC15M-26DEC200215-15",
   "KXBTC15M-26DEC200815-15",
-  "KXBTC15M-26DEC200830-30"
+  "KXBTC15M-26DEC200830-30",
+  "KXBTC15M-26DEC201300-00"
  ],
  "pause_until": null,
  "status": "running",
- "last_run": "2026-12-20T13:17:39Z",
+ "last_run": "2026-12-20T17:54:21Z",
  "errors": [],
  "config": {
   "enabled": true,
