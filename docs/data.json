@@ -1,7 +1,7 @@
 {
  "started": "2026-11-25T06:15:40Z",
  "start_bankroll": 150,
- "bankroll": 122.84,
+ "bankroll": 124.17,
  "trades": [
   {
    "id": "KXBTC15M-26NOV250145-45-yes",
@@ -342,6 +342,26 @@
    "settled": "2026-12-19T19:30:44Z",
    "result": "win",
    "pl": 1.5
+  },
+  {
+   "id": "KXBTC15M-26DEC192030-30-no",
+   "ticker": "KXBTC15M-26DEC192030-30",
+   "series": "KXBTC15M",
+   "side": "no",
+   "price": 0.977,
+   "contracts": 62,
+   "fee": 0.1,
+   "cost": 60.67,
+   "p": 0.9779,
+   "edge": -0.0007,
+   "safety": 2.01,
+   "strike": 46978.52,
+   "opened": "2026-12-20T01:27:15Z",
+   "close_time": "2026-12-20T01:30:00Z",
+   "mins_left": 2.73,
+   "settled": "2026-12-20T01:30:32Z",
+   "result": "win",
+   "pl": 1.33
   }
  ],
  "decisions": [
@@ -1695,6 +1715,24 @@
    "reason": "price above limit 99c"
   },
   {
+   "t": "2026-12-20T01:27:15Z",
+   "series": "KXBTC15M",
+   "ticker": "KXBTC15M-26DEC192030-30",
+   "mins_left": 2.73,
+   "yes_ask": 0.024,
+   "no_ask": 0.977,
+   "side": "no",
+   "ask": 0.977,
+   "p": 0.9779,
+   "edge": -0.0007,
+   "safety": 2.01,
+   "jump": 0.03,
+   "strike": 46978.52,
+   "est": 46908.43,
+   "action": "bet",
+   "reason": "62 contracts, cost $60.67"
+  },
+  {
    "series": "KXGOLD15M",
    "action": "skip",
    "reason": "no open market"
@@ -1792,7 +1830,8 @@
   "KXBTC15M-26DEC190600-00": "price above limit 99c",
   "KXBTC15M-26DEC191100-00": "too close to target",
   "KXBTC15M-26DEC191430-30": "bet",
-  "KXBTC15M-26DEC191730-30": "price above limit 99c"
+  "KXBTC15M-26DEC191730-30": "price above limit 99c",
+  "KXBTC15M-26DEC192030-30": "bet"
  },
  "windows_seen": [
   "KXBTC15M-26NOV250130-30",
@@ -1959,11 +1998,13 @@
   "KXBTC15M-26DEC191430-30",
   "KXBTC15M-26DEC191445-45",
   "KXBTC15M-26DEC191730-30",
-  "KXBTC15M-26DEC191745-45"
+  "KXBTC15M-26DEC191745-45",
+  "KXBTC15M-26DEC192030-30",
+  "KXBTC15M-26DEC192045-45"
  ],
  "pause_until": null,
  "status": "running",
- "last_run": "2026-12-19T22:36:36Z",
+ "last_run": "2026-12-20T01:31:02Z",
  "errors": [],
  "config": {
   "enabled": true,
