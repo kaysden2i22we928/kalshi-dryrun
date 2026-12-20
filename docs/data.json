@@ -1,7 +1,7 @@
 {
  "started": "2026-11-25T06:15:40Z",
  "start_bankroll": 150,
- "bankroll": 124.17,
+ "bankroll": 62.05,
  "trades": [
   {
    "id": "KXBTC15M-26NOV250145-45-yes",
@@ -362,6 +362,26 @@
    "settled": "2026-12-20T01:30:32Z",
    "result": "win",
    "pl": 1.33
+  },
+  {
+   "id": "KXBTC15M-26DEC201600-00-no",
+   "ticker": "KXBTC15M-26DEC201600-00",
+   "series": "KXBTC15M",
+   "side": "no",
+   "price": 0.985,
+   "contracts": 63,
+   "fee": 0.07,
+   "cost": 62.12,
+   "p": 0.9781,
+   "edge": -0.008,
+   "safety": 2.02,
+   "strike": 46729.04,
+   "opened": "2026-12-20T20:56:20Z",
+   "close_time": "2026-12-20T21:00:00Z",
+   "mins_left": 3.65,
+   "settled": null,
+   "result": null,
+   "pl": 0.0
   }
  ],
  "decisions": [
@@ -1757,6 +1777,24 @@
    "reason": "price above limit 99c"
   },
   {
+   "t": "2026-12-20T20:56:20Z",
+   "series": "KXBTC15M",
+   "ticker": "KXBTC15M-26DEC201600-00",
+   "mins_left": 3.65,
+   "yes_ask": 0.016,
+   "no_ask": 0.985,
+   "side": "no",
+   "ask": 0.985,
+   "p": 0.9781,
+   "edge": -0.008,
+   "safety": 2.02,
+   "jump": 0.72,
+   "strike": 46729.04,
+   "est": 46657.3,
+   "action": "bet",
+   "reason": "63 contracts, cost $62.12"
+  },
+  {
    "series": "KXGOLD15M",
    "action": "skip",
    "reason": "no open market"
@@ -1857,7 +1895,8 @@
   "KXBTC15M-26DEC191730-30": "price above limit 99c",
   "KXBTC15M-26DEC192030-30": "bet",
   "KXBTC15M-26DEC200200-00": "price above limit 99c",
-  "KXBTC15M-26DEC200815-15": "price above limit 99c"
+  "KXBTC15M-26DEC200815-15": "price above limit 99c",
+  "KXBTC15M-26DEC201600-00": "bet"
  },
  "windows_seen": [
   "KXBTC15M-26NOV250130-30",
@@ -2031,11 +2070,12 @@
   "KXBTC15M-26DEC200215-15",
   "KXBTC15M-26DEC200815-15",
   "KXBTC15M-26DEC200830-30",
-  "KXBTC15M-26DEC201300-00"
+  "KXBTC15M-26DEC201300-00",
+  "KXBTC15M-26DEC201600-00"
  ],
  "pause_until": null,
  "status": "running",
- "last_run": "2026-12-20T17:54:21Z",
+ "last_run": "2026-12-20T20:56:51Z",
  "errors": [],
  "config": {
   "enabled": true,
