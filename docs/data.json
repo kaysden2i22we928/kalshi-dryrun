@@ -1,7 +1,7 @@
 {
  "started": "2026-11-25T06:15:40Z",
  "start_bankroll": 150,
- "bankroll": 62.05,
+ "bankroll": 125.05,
  "trades": [
   {
    "id": "KXBTC15M-26NOV250145-45-yes",
@@ -379,9 +379,9 @@
    "opened": "2026-12-20T20:56:20Z",
    "close_time": "2026-12-20T21:00:00Z",
    "mins_left": 3.65,
-   "settled": null,
-   "result": null,
-   "pl": 0.0
+   "settled": "2026-12-20T23:58:25Z",
+   "result": "win",
+   "pl": 0.88
   }
  ],
  "decisions": [
@@ -1798,6 +1798,30 @@
    "series": "KXGOLD15M",
    "action": "skip",
    "reason": "no open market"
+  },
+  {
+   "t": "2026-12-20T23:59:41Z",
+   "series": "KXBTC15M",
+   "ticker": "KXBTC15M-26DEC201900-00",
+   "mins_left": 0.31,
+   "yes_ask": 1.0,
+   "no_ask": 0.001,
+   "side": "yes",
+   "ask": 1.0,
+   "action": "skip",
+   "reason": "price above limit 99c"
+  },
+  {
+   "t": "2026-12-20T23:59:41Z",
+   "series": "KXGOLD15M",
+   "ticker": "KXGOLD15M-26DEC201900-00",
+   "mins_left": 0.31,
+   "yes_ask": 1.0,
+   "no_ask": 0.001,
+   "side": "yes",
+   "ask": 1.0,
+   "action": "skip",
+   "reason": "price above limit 99c"
   }
  ],
  "skips": {
@@ -1896,7 +1920,9 @@
   "KXBTC15M-26DEC192030-30": "bet",
   "KXBTC15M-26DEC200200-00": "price above limit 99c",
   "KXBTC15M-26DEC200815-15": "price above limit 99c",
-  "KXBTC15M-26DEC201600-00": "bet"
+  "KXBTC15M-26DEC201600-00": "bet",
+  "KXBTC15M-26DEC201900-00": "price above limit 99c",
+  "KXGOLD15M-26DEC201900-00": "price above limit 99c"
  },
  "windows_seen": [
   "KXBTC15M-26NOV250130-30",
@@ -2071,11 +2097,15 @@
   "KXBTC15M-26DEC200815-15",
   "KXBTC15M-26DEC200830-30",
   "KXBTC15M-26DEC201300-00",
-  "KXBTC15M-26DEC201600-00"
+  "KXBTC15M-26DEC201600-00",
+  "KXBTC15M-26DEC201900-00",
+  "KXGOLD15M-26DEC201900-00",
+  "KXBTC15M-26DEC201915-15",
+  "KXGOLD15M-26DEC201915-15"
  ],
  "pause_until": null,
  "status": "running",
- "last_run": "2026-12-20T20:56:51Z",
+ "last_run": "2026-12-21T00:07:14Z",
  "errors": [],
  "config": {
   "enabled": true,
