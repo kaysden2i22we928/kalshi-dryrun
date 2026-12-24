@@ -1,7 +1,7 @@
 {
  "started": "2026-11-25T06:15:40Z",
  "start_bankroll": 150,
- "bankroll": 144.47,
+ "bankroll": 148.15,
  "trades": [
   {
    "id": "KXBTC15M-26NOV250145-45-yes",
@@ -442,6 +442,26 @@
    "settled": "2026-12-24T02:00:39Z",
    "result": "win",
    "pl": 17.84
+  },
+  {
+   "id": "KXBTC15M-26DEC241615-15-no",
+   "ticker": "KXBTC15M-26DEC241615-15",
+   "series": "KXBTC15M",
+   "side": "no",
+   "price": 0.948,
+   "contracts": 76,
+   "fee": 0.27,
+   "cost": 72.32,
+   "p": 0.9821,
+   "edge": 0.0306,
+   "safety": 2.1,
+   "strike": 48551.76,
+   "opened": "2026-12-24T21:13:04Z",
+   "close_time": "2026-12-24T21:15:00Z",
+   "mins_left": 1.93,
+   "settled": "2026-12-24T21:15:35Z",
+   "result": "win",
+   "pl": 3.68
   }
  ],
  "decisions": [
@@ -2227,6 +2247,29 @@
    "ask": 1.0,
    "action": "skip",
    "reason": "price above limit 99c"
+  },
+  {
+   "t": "2026-12-24T21:13:04Z",
+   "series": "KXBTC15M",
+   "ticker": "KXBTC15M-26DEC241615-15",
+   "mins_left": 1.93,
+   "yes_ask": 0.053,
+   "no_ask": 0.948,
+   "side": "no",
+   "ask": 0.948,
+   "p": 0.9821,
+   "edge": 0.0306,
+   "safety": 2.1,
+   "jump": 0.0,
+   "strike": 48551.76,
+   "est": 48447.13,
+   "action": "bet",
+   "reason": "76 contracts, cost $72.32"
+  },
+  {
+   "series": "KXGOLD15M",
+   "action": "skip",
+   "reason": "no open market"
   }
  ],
  "skips": {
@@ -2350,7 +2393,8 @@
   "KXBTC15M-26DEC232100-00": "price above limit 99c",
   "KXGOLD15M-26DEC232100-00": "bet",
   "KXBTC15M-26DEC241100-00": "price above limit 99c",
-  "KXGOLD15M-26DEC241100-00": "price above limit 99c"
+  "KXGOLD15M-26DEC241100-00": "price above limit 99c",
+  "KXBTC15M-26DEC241615-15": "bet"
  },
  "windows_seen": [
   "KXBTC15M-26NOV250130-30",
@@ -2575,11 +2619,13 @@
   "KXBTC15M-26DEC241100-00",
   "KXGOLD15M-26DEC241100-00",
   "KXBTC15M-26DEC241115-15",
-  "KXGOLD15M-26DEC241115-15"
+  "KXGOLD15M-26DEC241115-15",
+  "KXBTC15M-26DEC241615-15",
+  "KXBTC15M-26DEC241630-30"
  ],
  "pause_until": null,
  "status": "running",
- "last_run": "2026-12-24T16:04:07Z",
+ "last_run": "2026-12-24T21:17:50Z",
  "errors": [],
  "config": {
   "enabled": true,
