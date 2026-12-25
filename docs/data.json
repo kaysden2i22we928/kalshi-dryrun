@@ -1,7 +1,7 @@
 {
  "started": "2026-11-25T06:15:40Z",
  "start_bankroll": 150,
- "bankroll": 148.15,
+ "bankroll": 161.4,
  "trades": [
   {
    "id": "KXBTC15M-26NOV250145-45-yes",
@@ -462,6 +462,26 @@
    "settled": "2026-12-24T21:15:35Z",
    "result": "win",
    "pl": 3.68
+  },
+  {
+   "id": "KXBTC15M-26DEC251600-00-no",
+   "ticker": "KXBTC15M-26DEC251600-00",
+   "series": "KXBTC15M",
+   "side": "no",
+   "price": 0.84,
+   "contracts": 88,
+   "fee": 0.83,
+   "cost": 74.75,
+   "p": 0.9965,
+   "edge": 0.147,
+   "safety": 2.69,
+   "strike": 49368.57,
+   "opened": "2026-12-25T20:59:01Z",
+   "close_time": "2026-12-25T21:00:00Z",
+   "mins_left": 0.98,
+   "settled": "2026-12-25T21:00:32Z",
+   "result": "win",
+   "pl": 13.25
   }
  ],
  "decisions": [
@@ -2303,6 +2323,24 @@
    "reason": "price above limit 99c"
   },
   {
+   "t": "2026-12-25T20:59:01Z",
+   "series": "KXBTC15M",
+   "ticker": "KXBTC15M-26DEC251600-00",
+   "mins_left": 0.98,
+   "yes_ask": 0.17,
+   "no_ask": 0.84,
+   "side": "no",
+   "ask": 0.84,
+   "p": 0.9965,
+   "edge": 0.147,
+   "safety": 2.69,
+   "jump": 0.93,
+   "strike": 49368.57,
+   "est": 49304.9,
+   "action": "bet",
+   "reason": "88 contracts, cost $74.75"
+  },
+  {
    "series": "KXGOLD15M",
    "action": "skip",
    "reason": "no open market"
@@ -2433,7 +2471,8 @@
   "KXBTC15M-26DEC241615-15": "bet",
   "KXBTC15M-26DEC242030-30": "price above limit 99c",
   "KXBTC15M-26DEC250300-00": "price above limit 99c",
-  "KXBTC15M-26DEC251045-45": "price above limit 99c"
+  "KXBTC15M-26DEC251045-45": "price above limit 99c",
+  "KXBTC15M-26DEC251600-00": "bet"
  },
  "windows_seen": [
   "KXBTC15M-26NOV250130-30",
@@ -2665,11 +2704,13 @@
   "KXBTC15M-26DEC250300-00",
   "KXBTC15M-26DEC250315-15",
   "KXBTC15M-26DEC251045-45",
-  "KXBTC15M-26DEC251100-00"
+  "KXBTC15M-26DEC251100-00",
+  "KXBTC15M-26DEC251600-00",
+  "KXBTC15M-26DEC251615-15"
  ],
  "pause_until": null,
  "status": "running",
- "last_run": "2026-12-25T15:46:46Z",
+ "last_run": "2026-12-25T21:02:03Z",
  "errors": [],
  "config": {
   "enabled": true,
