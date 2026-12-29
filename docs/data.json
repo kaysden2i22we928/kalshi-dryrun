@@ -1,7 +1,7 @@
 {
  "started": "2026-11-25T06:15:40Z",
  "start_bankroll": 150,
- "bankroll": 175.98,
+ "bankroll": 88.72,
  "trades": [
   {
    "id": "KXBTC15M-26NOV250145-45-yes",
@@ -582,6 +582,26 @@
    "settled": "2026-12-29T01:00:35Z",
    "result": "win",
    "pl": 3.15
+  },
+  {
+   "id": "KXBTC15M-26DEC290315-15-no",
+   "ticker": "KXBTC15M-26DEC290315-15",
+   "series": "KXBTC15M",
+   "side": "no",
+   "price": 0.979,
+   "contracts": 89,
+   "fee": 0.13,
+   "cost": 87.26,
+   "p": 0.9818,
+   "edge": 0.0013,
+   "safety": 2.09,
+   "strike": 48456.7,
+   "opened": "2026-12-29T08:10:49Z",
+   "close_time": "2026-12-29T08:15:00Z",
+   "mins_left": 4.18,
+   "settled": null,
+   "result": null,
+   "pl": 0.0
   }
  ],
  "decisions": [
@@ -2684,6 +2704,42 @@
    "est": 3605.33,
    "action": "bet",
    "reason": "89 contracts, cost $85.85"
+  },
+  {
+   "t": "2026-12-29T08:10:49Z",
+   "series": "KXBTC15M",
+   "ticker": "KXBTC15M-26DEC290315-15",
+   "mins_left": 4.18,
+   "yes_ask": 0.022,
+   "no_ask": 0.979,
+   "side": "no",
+   "ask": 0.979,
+   "p": 0.9818,
+   "edge": 0.0013,
+   "safety": 2.09,
+   "jump": 1.06,
+   "strike": 48456.7,
+   "est": 48323.35,
+   "action": "bet",
+   "reason": "89 contracts, cost $87.26"
+  },
+  {
+   "t": "2026-12-29T08:11:19Z",
+   "series": "KXGOLD15M",
+   "ticker": "KXGOLD15M-26DEC290315-15",
+   "mins_left": 3.67,
+   "yes_ask": 0.976,
+   "no_ask": 0.025,
+   "side": "yes",
+   "ask": 0.976,
+   "p": 0.6508,
+   "edge": -0.327,
+   "safety": 0.39,
+   "jump": 0.15,
+   "strike": 3612.26,
+   "est": 3613.39,
+   "action": "skip",
+   "reason": "too close to target"
   }
  ],
  "skips": {
@@ -2829,7 +2885,9 @@
   "KXBTC15M-26DEC281200-00": "price above limit 99c",
   "KXGOLD15M-26DEC281200-00": "price above limit 99c",
   "KXBTC15M-26DEC282000-00": "price above limit 99c",
-  "KXGOLD15M-26DEC282000-00": "bet"
+  "KXGOLD15M-26DEC282000-00": "bet",
+  "KXBTC15M-26DEC290315-15": "bet",
+  "KXGOLD15M-26DEC290315-15": "too close to target"
  },
  "windows_seen": [
   "KXBTC15M-26NOV250130-30",
@@ -3095,11 +3153,13 @@
   "KXBTC15M-26DEC282000-00",
   "KXGOLD15M-26DEC282000-00",
   "KXBTC15M-26DEC282015-15",
-  "KXGOLD15M-26DEC282015-15"
+  "KXGOLD15M-26DEC282015-15",
+  "KXBTC15M-26DEC290315-15",
+  "KXGOLD15M-26DEC290315-15"
  ],
  "pause_until": null,
  "status": "running",
- "last_run": "2026-12-29T01:05:52Z",
+ "last_run": "2026-12-29T08:11:19Z",
  "errors": [],
  "config": {
   "enabled": true,
