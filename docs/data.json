@@ -1,7 +1,7 @@
 {
  "started": "2026-11-25T06:15:40Z",
  "start_bankroll": 150,
- "bankroll": 88.72,
+ "bankroll": 90.16,
  "trades": [
   {
    "id": "KXBTC15M-26NOV250145-45-yes",
@@ -602,6 +602,46 @@
    "settled": "2026-12-29T16:29:45Z",
    "result": "loss",
    "pl": -87.26
+  },
+  {
+   "id": "KXGOLD15M-26DEC310645-45-yes",
+   "ticker": "KXGOLD15M-26DEC310645-45",
+   "series": "KXGOLD15M",
+   "side": "yes",
+   "price": 0.972,
+   "contracts": 45,
+   "fee": 0.09,
+   "cost": 43.83,
+   "p": 0.9892,
+   "edge": 0.0152,
+   "safety": 2.3,
+   "strike": 3556.96,
+   "opened": "2026-12-31T11:41:02Z",
+   "close_time": "2026-12-31T11:45:00Z",
+   "mins_left": 3.97,
+   "settled": "2026-12-31T11:45:34Z",
+   "result": "win",
+   "pl": 1.17
+  },
+  {
+   "id": "KXBTC15M-26DEC310645-45-yes",
+   "ticker": "KXBTC15M-26DEC310645-45",
+   "series": "KXBTC15M",
+   "side": "yes",
+   "price": 0.987,
+   "contracts": 22,
+   "fee": 0.02,
+   "cost": 21.73,
+   "p": 0.9803,
+   "edge": -0.0076,
+   "safety": 2.06,
+   "strike": 50966.1,
+   "opened": "2026-12-31T11:42:48Z",
+   "close_time": "2026-12-31T11:45:00Z",
+   "mins_left": 2.19,
+   "settled": "2026-12-31T11:45:34Z",
+   "result": "win",
+   "pl": 0.27
   }
  ],
  "decisions": [
@@ -2923,6 +2963,42 @@
    "est": 3566.26,
    "action": "skip",
    "reason": "market and model disagree on side"
+  },
+  {
+   "t": "2026-12-31T11:41:02Z",
+   "series": "KXGOLD15M",
+   "ticker": "KXGOLD15M-26DEC310645-45",
+   "mins_left": 3.97,
+   "yes_ask": 0.972,
+   "no_ask": 0.029,
+   "side": "yes",
+   "ask": 0.972,
+   "p": 0.9892,
+   "edge": 0.0152,
+   "safety": 2.3,
+   "jump": 0.41,
+   "strike": 3556.96,
+   "est": 3563.43,
+   "action": "bet",
+   "reason": "45 contracts, cost $43.83"
+  },
+  {
+   "t": "2026-12-31T11:42:48Z",
+   "series": "KXBTC15M",
+   "ticker": "KXBTC15M-26DEC310645-45",
+   "mins_left": 2.19,
+   "yes_ask": 0.987,
+   "no_ask": 0.014,
+   "side": "yes",
+   "ask": 0.987,
+   "p": 0.9803,
+   "edge": -0.0076,
+   "safety": 2.06,
+   "jump": 0.71,
+   "strike": 50966.1,
+   "est": 51046.36,
+   "action": "bet",
+   "reason": "22 contracts, cost $21.73"
   }
  ],
  "skips": {
@@ -3083,7 +3159,9 @@
   "KXBTC15M-26DEC301830-30": "market and model disagree on side",
   "KXGOLD15M-26DEC301830-30": "price above limit 99c",
   "KXBTC15M-26DEC302300-00": "too close to target",
-  "KXGOLD15M-26DEC302300-00": "market and model disagree on side"
+  "KXGOLD15M-26DEC302300-00": "market and model disagree on side",
+  "KXBTC15M-26DEC310645-45": "bet",
+  "KXGOLD15M-26DEC310645-45": "bet"
  },
  "windows_seen": [
   "KXBTC15M-26NOV250130-30",
@@ -3375,11 +3453,15 @@
   "KXGOLD15M-26DEC301845-45",
   "KXBTC15M-26DEC301845-45",
   "KXBTC15M-26DEC302300-00",
-  "KXGOLD15M-26DEC302300-00"
+  "KXGOLD15M-26DEC302300-00",
+  "KXBTC15M-26DEC310645-45",
+  "KXGOLD15M-26DEC310645-45",
+  "KXBTC15M-26DEC310700-00",
+  "KXGOLD15M-26DEC310700-00"
  ],
  "pause_until": null,
  "status": "running",
- "last_run": "2026-12-31T03:57:37Z",
+ "last_run": "2026-12-31T11:49:52Z",
  "errors": [],
  "config": {
   "enabled": true,
