@@ -3557,11 +3557,12 @@
   "KXBTC15M-26DEC311415-15",
   "KXGOLD15M-26DEC311415-15",
   "KXBTC15M-26DEC311930-30",
-  "KXBTC15M-26DEC311945-45"
+  "KXBTC15M-26DEC311945-45",
+  "KXBTC15M-27JAN010245-45"
  ],
  "pause_until": null,
  "status": "running",
- "last_run": "2027-01-01T00:34:55Z",
+ "last_run": "2027-01-01T07:39:00Z",
  "errors": [],
  "config": {
   "enabled": true,
