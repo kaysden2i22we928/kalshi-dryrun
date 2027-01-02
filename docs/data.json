@@ -3119,6 +3119,18 @@
    "reason": "price above limit 99c"
   },
   {
+   "t": "2027-01-02T02:44:45Z",
+   "series": "KXBTC15M",
+   "ticker": "KXBTC15M-27JAN012145-45",
+   "mins_left": 0.25,
+   "yes_ask": 1.0,
+   "no_ask": 0.001,
+   "side": "yes",
+   "ask": 1.0,
+   "action": "skip",
+   "reason": "price above limit 99c"
+  },
+  {
    "series": "KXGOLD15M",
    "action": "skip",
    "reason": "no open market"
@@ -3289,7 +3301,8 @@
   "KXGOLD15M-26DEC311415-15": "price above limit 99c",
   "KXBTC15M-26DEC311930-30": "bet",
   "KXBTC15M-27JAN011115-15": "too close to target",
-  "KXBTC15M-27JAN011715-15": "price above limit 99c"
+  "KXBTC15M-27JAN011715-15": "price above limit 99c",
+  "KXBTC15M-27JAN012145-45": "price above limit 99c"
  },
  "windows_seen": [
   "KXBTC15M-26NOV250130-30",
@@ -3593,11 +3606,13 @@
   "KXBTC15M-27JAN010245-45",
   "KXBTC15M-27JAN011115-15",
   "KXBTC15M-27JAN011715-15",
-  "KXBTC15M-27JAN011730-30"
+  "KXBTC15M-27JAN011730-30",
+  "KXBTC15M-27JAN012145-45",
+  "KXBTC15M-27JAN012200-00"
  ],
  "pause_until": null,
  "status": "running",
- "last_run": "2027-01-01T22:22:14Z",
+ "last_run": "2027-01-02T02:53:04Z",
  "errors": [],
  "config": {
   "enabled": true,
